@@ -19,7 +19,8 @@ For video support (using FFMpeg library LIBAV), also do:
 brew install ffmpeg --build-from-source
 ```
 
-### Linux: Debian based distributions (Ex: Ubuntu, Raspberry Pi OS, etc) 
+### Linux: Debian 
+Ex: Ubuntu, Mint, ElementaryOS, Raspberry Pi OS, etc
 
 ```bash
 sudo apt install git cmake xorg-dev libglu1-mesa-dev
@@ -31,7 +32,8 @@ For video support (using FFMpeg library LIBAV), also do:
 sudo apt install ffmpeg libavcodec-dev libavcodec-extra libavfilter-dev libavfilter-extra libavdevice-dev libavformat-dev libavutil-dev libswscale-dev libv4l-dev libjpeg-dev libpng-dev libtiff-dev
 ```
 
-### Linux: Debian based distributions with no Window manager (Raspberry Pi OS)
+### Linux: Debian derivative with no Window manager
+Unlike the previous case this is for running vera applications with no window manager (X11 or Wayland) this allows to run an application after start up directly from the drm/gbm session is started. This work particularly well on Raspberry Pi hardware, allowing the use of all the available resources.
 
 ```bash
 sudo apt install git cmake libgbm-dev libdrm-dev libegl1-mesa-dev libgles2-mesa-dev
