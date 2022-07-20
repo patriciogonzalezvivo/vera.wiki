@@ -1,6 +1,6 @@
 VERA is a C++ library, so in order to try it you will need to do it through a project that use it. In this case we will download and compile [this HELLO WORLD project](https://github.com/patriciogonzalezvivo/vera_hello_world)
 
-### For windows managers like MacOS, Windows or Linux (with X11/wayland Window Manager) (all through GLFW) 
+### Native app on MacOS, Windows or Linux with window manager
 
 ```bash
 git clone --recursive https://github.com/patriciogonzalezvivo/vera_hello_world.git
@@ -12,7 +12,7 @@ make
 ./hello_3d_world
 ```
 
-### For Linux with no X11 Window Manager
+### Native app On Linux with no Window Manager
 
 ```bash
 git clone --recursive https://github.com/patriciogonzalezvivo/vera_hello_world.git
@@ -24,7 +24,7 @@ make
 ./hello_3d_world
 ```
 
-### As a Emscripten WebAssembly project
+### As WebAssembly app
 
 ```bash
 git clone --recursive https://github.com/patriciogonzalezvivo/vera_hello_world.git
