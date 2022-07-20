@@ -32,14 +32,14 @@ For video support (using FFMpeg library LIBAV), also do:
 sudo apt install ffmpeg libavcodec-dev libavcodec-extra libavfilter-dev libavfilter-extra libavdevice-dev libavformat-dev libavutil-dev libswscale-dev libv4l-dev libjpeg-dev libpng-dev libtiff-dev
 ```
 
-### Linux: Debian derivative with no Window manager
+### Linux: Debian with no Window manager
 Unlike the previous case this is for running vera applications with no window manager (X11 or Wayland) this allows to run an application after start up directly from the drm/gbm session is started. This work particularly well on Raspberry Pi hardware, allowing the use of all the available resources.
 
 ```bash
 sudo apt install git cmake libgbm-dev libdrm-dev libegl1-mesa-dev libgles2-mesa-dev
 ```
 
-### Linux: Fedora distribution
+### Linux: Fedora
 
 ```bash
 sudo dnf install git gcc-c++ cmake mesa-libGLU-devel glfw-devel libXi-devel libXxf86vm-devel 
@@ -52,7 +52,7 @@ For video support (using FFMpeg library LIBAV), also do:
 sudo dnf install ffmpeg ffmpeg-devel
 ```
 
-### Linux: Arch distribution
+### Linux: Arch
 
 ```bash
 sudo pacman -S glu glfw-x11
@@ -64,7 +64,7 @@ For video support (using FFMpeg library LIBAV), also do:
 sudo pacman -S ffmpeg
 ```
 
-### Emscripten WebAssembly project
+### WebAssembly app
 
 Follow [emscripten installation instructions](https://emscripten.org/docs/getting_started/downloads.html#installation-instructions):
 
